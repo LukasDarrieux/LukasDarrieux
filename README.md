@@ -15,7 +15,7 @@ Sou **Desenvolvedor .NET Senior** com foco em tecnologias **web** e **arquitetur
 ---
 
 ## 🧠 Atualmente focado em:
-- Desenvolvimento de **Web APIs RESTful** 
+- Desenvolvimento de **Web APIs RESTfull** 
 - Aplicações com **ASP.NET Core | ASP .NET Core MVC | ASP .NET Core API | React JS**
 - Integrações via mensageria com **RabbitMQ**
 - Arquitetura baseada em **microserviços**
@@ -26,8 +26,8 @@ Sou **Desenvolvedor .NET Senior** com foco em tecnologias **web** e **arquitetur
 
 ## 📍 Experiência profissional
 
-- 🏢 **Benner** – Desenvolvedor .NET Senior (05/2026 - atual)
-  Desenvolvimento de software para o setor de Saúde e Planos de Saúde utilizando a plataforma .NET, C#, SQL Server, Oracle, ASP .NET MVC. 
+- 🏢 **Benner** – Desenvolvedor .NET Senior (05/2026 - 11/2026)
+  Desenvolvimento de software para o setor de Saúde e Planos de Saúde utilizando a plataforma .NET, C#, SQL Server, Oracle, ASP .NET MVC, Angular, Delphi. 
 
 - 🏢 **Stefanini** – Desenvolvedor .NET Pleno (09/2025 - 05/2026)
   Desenvolvimento de software para o setor de marketplace, utilizando .NET Core 9.0, C#, PostgreSQL, RabbitMQ, Docker, Testes unitários, Testes de integração, Elasticsearch, ReactJS, Typescript, criação de API RESTFull, CQRS, DDD, Elasticsearch, Kibana, GitLab, CI e CD. 
@@ -60,5 +60,5 @@ Sou **Desenvolvedor .NET Senior** com foco em tecnologias **web** e **arquitetur
 
 ## 💻 Também tenho conhecimento nas tecnologias e linguagens de progrmação
 - Java, PHP, C, C++, Visual Basic, Visual Basic 6.0, Delphi
-- Criação de relatórios utilizando FastReport e ReportViewer .NET
+- Criação de relatórios utilizando FastReport, ReportViewer .NET e Stimulsoft
 - IDE RAD Studio embarcadero
